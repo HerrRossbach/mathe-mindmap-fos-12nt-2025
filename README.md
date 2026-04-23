@@ -12,37 +12,7 @@ Die Mindmap ermöglicht es Schülern:
 
 ---
 
-## 📖 Verwendung
 
-### Installation
-1. **Entpacke** `aufgaben_FINAL_v3.zip`
-2. Du erhältst den Ordner `aufgaben_final2/` mit 82 Bildern (41 Aufgaben × 2)
-3. Lege diesen Ordner **neben** die Datei `index.html`
-4. **Doppelklick** auf `index.html` → Mindmap öffnet sich im Browser
-
-### Struktur im Browser
-```
-Mindmap-Zentrum: "Mathe FOS12"
-  ├─ Analysis
-  │   ├─ Ohne Hilfsmittel
-  │   │   ├─ Ganzrationale Funktionen → [Aufgaben anklicken]
-  │   │   ├─ Integral
-  │   │   └─ ...
-  │   └─ Mit Hilfsmittel
-  │       ├─ Ganzrationale Funktionen
-  │       └─ ...
-  └─ Stochastik
-      ├─ Ohne Hilfsmittel
-      └─ Mit Hilfsmittel
-```
-
-Schüler können:
-- **Knoten anklicken** → Unterthemen aufklappen/zuklappen
-- **Auf Aufgabentitel klicken** → Modal mit Aufgabenseite öffnet sich
-- **"Lösung anzeigen"** klicken → Lösungsseite wird angezeigt
-- **Mit ESC oder X schließen** → Zurück zur Mindmap
-
----
 
 ## 🖼️ Die Bilder – Was sie zeigen
 
@@ -98,29 +68,6 @@ Diese Bilder sind **offizielle Prüfungsaufgaben** des Kultusministeriums.
 **Erstellung:** Claude (KI-Assistent von Anthropic)
 - **Funktion:** Zuschneiden, Zuordnen und interaktive Präsentation
 - **Verwendung:** Lehrmaterial für FOS12 Mathe-Vorbereitung
-
----
-
-## 📊 Dateistruktur
-
-```
-dein_ordner/
-├── index.html                          (Hauptdatei - Mindmap App)
-├── README.md                           (Diese Datei)
-└── aufgaben_final2/                    (82 Bilder)
-    ├── T1_A1_aufgabe.png              (Aufgabe 1 - Ganzrationale Funktion)
-    ├── T1_A1_loesung.png              (Lösung zu Aufgabe 1)
-    ├── T1_A2.1_aufgabe.png            (Aufgabe 2.1 - Nullstellen)
-    ├── T1_A2.1_loesung.png
-    ├── T1_A2.2_aufgabe.png            (Aufgabe 2.2 - Integral)
-    ├── T1_A2.2_loesung.png
-    ├── T1_A3.1_aufgabe.png            (Aufgabe 3.1 - Graphisches Ableiten)
-    ├── T1_A3.1_loesung.png
-    ├── ... (weitere 66 Dateien)
-    └── T2_SII_4.2_loesung.png         (Letzte Aufgabe)
-```
-
-**Gesamt:** 82 Dateien (41 Aufgaben × 2), ~19 MB
 
 ---
 
